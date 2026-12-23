@@ -14,7 +14,7 @@ github.com/pierrre/compare v1.6.3 h1:dvMXDmvo03XS+Bn+Aj1TwauZG561hJY/cirrGah1/PA
 github.com/pierrre/compare v1.6.3/go.mod h1:BShKczlNinRBmYNOG5oepMn33AFGBQnBfxxZt7X002k=
 github.com/pierrre/go-libs v0.41.7 h1:nDuP1ucKhyjBIv5/MpoNdjBjpuw4sHV70DXoiCnRJzg=
 github.com/pierrre/go-libs v0.41.7/go.mod h1:e+4GkK/u3p8K9tVPbSBMSKSNMjP0B1cvyhxpDy/Kg4A=
-github.com/pierrre/pretty v0.26.9 h1:CfTsd706wLY6U8T2xlwZLMJ/f2wKwsrrkALHRijSHPI=
-github.com/pierrre/pretty v0.26.9/go.mod h1:X4gZpzuQAIB/ZnBGm45LNVF2/enuXJuyMu56uMG9a6Q=
+github.com/pierrre/pretty v0.27.0 h1:NMNXuvPn/7ulLu3ZKMWo3ySjSe1M8czH+p/rpwTEeC8=
+github.com/pierrre/pretty v0.27.0/go.mod h1:FcLfDpoRaLLJ+/0U+TFs4Dw2h2Jar7OxLI+MvJzaUjU=
 github.com/the42/cartconvert v1.0.0 h1:g8kt6ic2GEhdcZ61ZP9GsWwhosVo5nCnH1n2/oAQXUU=
 github.com/the42/cartconvert v1.0.0/go.mod h1:fWO/msnJVhHqN1yX6OBoxSyfj7TEj1hHiL8bJSQsK30=
